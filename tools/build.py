@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import design
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--9ckk2d5c5326aby6b.jp"
-CSS_VER = "20261129d"
+CSS_VER = "20261129e"
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("ロボット手術とは", "/kiso/robot/"), ("保険が使える手術", "/hoken/jutsushiki/"), ("費用と高額療養費", "/hoken/kougaku/")]
 SECTION_NAME = {"kiso": ("基礎知識", "/kiso/"), "hoken": ("保険と費用", "/hoken/"), "taiken": ("体験記", "/taiken/")}
@@ -477,12 +477,12 @@ def render(url, title, desc, body):
 <main><div class="wrap">
 {main}</div></main>
 
-<footer class="site"><div class="wrap">
+<footer class="site"><div class="wrap foot"><div class="ft">
   <p>ロボット手術.jp は、ロボット支援手術の基礎知識と保険・費用を公的資料からまとめた情報サイトです。医療機関・厚生労働省・医療機器メーカーとは関係のない、ちんあなご編集部のサイトです。掲載内容は一般的な説明であり、診断や治療の助言ではありません。手術については必ず主治医にご相談ください。</p>
   <p>{" ・ ".join(f'<a href="{u}">{t}</a>' for t, u in [("トップ", "/")] + NAV)}</p>
   <p><a href="/operator/">運営者情報</a> ・ <a href="/editorial-policy/">編集方針</a> ・ <a href="/contact/">お問い合わせ</a> ・ <a href="/privacy/">プライバシーポリシー</a> ・ <a href="/disclaimer/">免責事項</a></p>
   <p>© 2026 ロボット手術.jp</p>
-</div></footer>
+</div><img class="mark" src="/assets/chinanago-mark.webp" width="80" height="80" alt="ちんあなご編集部のマーク" loading="lazy" decoding="async"></div></footer>
 </body>
 </html>
 """

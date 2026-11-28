@@ -168,77 +168,27 @@
  },
  "/contact/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
-    "author": "Marcy Sanchez",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "ダビンチ Xi のアームの先端（2016年、米陸軍病院）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/disclaimer/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
-    "author": "A.BourgeoisP",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "ダビンチ Xi の操作席のコントローラー（2023年9月、フランスの病院）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/editorial-policy/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
-    "author": "A.BourgeoisP",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "alt": "ダビンチ Xi の操作席（2023年9月、フランスの病院）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/operator/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
-    "author": "Marcy Sanchez",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "手術室に置かれたダビンチ Xi（2016年4月、米陸軍病院）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/privacy/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
-    "author": "Marcy Sanchez",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "ダビンチ Xi を使う手術中の手術室（2016年5月、米陸軍病院）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/": {

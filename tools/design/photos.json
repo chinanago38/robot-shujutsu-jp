@@ -1,0 +1,42 @@
+{
+ "/operator/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
+  "author": "Marcy Sanchez",
+  "license": "パブリックドメイン",
+  "licenseUrl": "",
+  "alt": "手術室に置かれた手術支援ロボット"
+ },
+ "/contact/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
+  "author": "Marcy Sanchez",
+  "license": "パブリックドメイン",
+  "licenseUrl": "",
+  "alt": "手術支援ロボットのアームの先端部分"
+ },
+ "/disclaimer/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
+  "author": "A.BourgeoisP",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "alt": "手術支援ロボットの操作台の手元の装置"
+ },
+ "/editorial-policy/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
+  "author": "A.BourgeoisP",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "alt": "手術支援ロボットの操作台"
+ },
+ "/privacy/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
+  "author": "Marcy Sanchez",
+  "license": "パブリックドメイン",
+  "licenseUrl": "",
+  "alt": "明かりを落とした手術室の手術支援ロボット"
+ }
+}

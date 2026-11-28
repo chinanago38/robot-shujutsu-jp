@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import design
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--9ckk2d5c5326aby6b.jp"
-CSS_VER = "20261129b"
+CSS_VER = "20261129d"
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("ロボット手術とは", "/kiso/robot/"), ("保険が使える手術", "/hoken/jutsushiki/"), ("費用と高額療養費", "/hoken/kougaku/")]
 SECTION_NAME = {"kiso": ("基礎知識", "/kiso/"), "hoken": ("保険と費用", "/hoken/"), "taiken": ("体験記", "/taiken/")}

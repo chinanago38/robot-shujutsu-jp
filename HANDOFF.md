@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-11-29 全面の写真を目で点検して差し替え（tools/design/curate.json）。hinotori の面は別の機種の写真を外して図にした。トップに本文を足し（3,000字以上）、指定語を言い換えた。次：足す面は curate.json に写真を書く。
 - 2026-11-29 メニューの面（運営の5面）に Wikimedia Commons の写真を置き、配色・見出し・メニュー・フッターを作り直した（52bd0bc・割り当ては tools/design/photos.json）。次：画像の webp 化は取り込みの許可の後。
 - 2026-11-29 本文をカード・表・流れの図の形に組み替えた（tools/design.py と assets/design.css。本文の字は変えていない）。次：スマホの見え方の確かめ。
 - 2026-11-27 写真カードと「要点の箱・手順・よくある質問」の見た目を足し、Commons の自由ライセンスの写真を 3 面に割り当てた（tools/photos/picked.tsv）。次：面の追加と箱の追記は seo-system/tools/gh-grow.js。

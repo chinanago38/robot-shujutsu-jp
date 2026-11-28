@@ -1,0 +1,336 @@
+{
+ "/hoken/jutsushiki/": {
+  "hero": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/New_Da_Vinci_Xi.jpg/1280px-New_Da_Vinci_Xi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg",
+   "author": "Alvarogarciamd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "手術室に置かれた手術支援ロボット ダビンチ Xi の本体"
+  },
+  "sec": [],
+  "gallery": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_08.jpg/1280px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_08.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "ダビンチ Xi の操作席の足元のペダル（2023年9月、フランスの病院）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_15.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_15.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "ダビンチ Xi の鉗子の動きを体験する展示（2023年9月）"
+   }
+  ]
+ },
+ "/hoken/kougaku/": {
+  "hero": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-474.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-474.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-474.jpg",
+   "author": "Marcy Sanchez",
+   "license": "パブリックドメイン",
+   "licenseUrl": "",
+   "alt": "ダビンチを使う手術を行う米陸軍病院の手術室（2016年5月）"
+  },
+  "sec": [],
+  "gallery": []
+ },
+ "/kiso/davinci/": {
+  "hero": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-484.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-484.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-484.jpg",
+   "author": "Marcy Sanchez",
+   "license": "パブリックドメイン",
+   "licenseUrl": "",
+   "alt": "ダビンチ Xi の操作席で手術する医師（2016年5月、米陸軍病院）"
+  },
+  "sec": [],
+  "gallery": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-015.jpg/960px-Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-015.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "手術室のダビンチと準備をする医療スタッフ（米空軍の研修施設）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-031.jpg/960px-Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-031.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Air_Force%27s_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-031.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "操作席のハンドコントロールを動かす手（米空軍の研修）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Quir%C3%B3fano_rob%C3%B3tico.jpg/1280px-Quir%C3%B3fano_rob%C3%B3tico.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quir%C3%B3fano_rob%C3%B3tico.jpg",
+    "author": "Hospitalhoms",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "患者側のアームと手術室の照明"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Surgeon_performing_robot-assisted_surgery.jpg/1280px-Surgeon_performing_robot-assisted_surgery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Surgeon_performing_robot-assisted_surgery.jpg",
+    "author": "Navy Medicine",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチの操作席で手術する米海軍の泌尿器科医（2020年8月）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cirugia_robotica2.jpg/960px-Cirugia_robotica2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cirugia_robotica2.jpg",
+    "author": "Hansfotos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "ブラジル・レシフェの病院のロボット手術。操作席の医師（2017年9月）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cirugia_robotica3.jpg/960px-Cirugia_robotica3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cirugia_robotica3.jpg",
+    "author": "Hansfotos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "ロボット手術で患者のそばに立つ医療チーム（2017年、レシフェ）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cirugia_robotica4.jpg/960px-Cirugia_robotica4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cirugia_robotica4.jpg",
+    "author": "Hansfotos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "モニターを見ながら進めるロボット手術（2017年、レシフェ）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cirugia_robotica5.jpg/960px-Cirugia_robotica5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cirugia_robotica5.jpg",
+    "author": "Hansfotos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "内視鏡の映像と手術チーム（2017年、レシフェ）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cirugia_robotica6.jpg/960px-Cirugia_robotica6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cirugia_robotica6.jpg",
+    "author": "Hansfotos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "手術室全体とロボットのアーム（2017年、レシフェ）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-493.jpg/960px-Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-493.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-493.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "訓練用の模型とロボットのアーム（米空軍の施設、2017年6月）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-498.jpg/960px-Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-498.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-498.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ロボット手術の訓練室で説明を受ける様子（2017年6月）"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-503.jpg/960px-Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-503.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-503.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "操作席のコントローラーを握る手（2017年6月）"
+   }
+  ]
+ },
+ "/kiso/hinotori/": {
+  "hero": null,
+  "sec": [],
+  "gallery": []
+ },
+ "/kiso/robot/": {
+  "hero": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cmglee_Cambridge_Science_Festival_2015_da_Vinci.jpg/1280px-Cmglee_Cambridge_Science_Festival_2015_da_Vinci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cmglee_Cambridge_Science_Festival_2015_da_Vinci.jpg",
+   "author": "Cmglee",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "alt": "公開された手術支援ロボット ダビンチ（2015年、英国の病院）"
+  },
+  "sec": [],
+  "gallery": []
+ },
+ "/contact/": {
+  "hero": null,
+  "sec": [
+   {
+    "head": "",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-507.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチ Xi のアームの先端（2016年、米陸軍病院）"
+   }
+  ],
+  "gallery": []
+ },
+ "/disclaimer/": {
+  "hero": null,
+  "sec": [
+   {
+    "head": "",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_10.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "ダビンチ Xi の操作席のコントローラー（2023年9月、フランスの病院）"
+   }
+  ],
+  "gallery": []
+ },
+ "/editorial-policy/": {
+  "hero": null,
+  "sec": [
+   {
+    "head": "",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_09.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "ダビンチ Xi の操作席（2023年9月、フランスの病院）"
+   }
+  ],
+  "gallery": []
+ },
+ "/operator/": {
+  "hero": null,
+  "sec": [
+   {
+    "head": "",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "手術室に置かれたダビンチ Xi（2016年4月、米陸軍病院）"
+   }
+  ],
+  "gallery": []
+ },
+ "/privacy/": {
+  "hero": null,
+  "sec": [
+   {
+    "head": "",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-477.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチ Xi を使う手術中の手術室（2016年5月、米陸軍病院）"
+   }
+  ],
+  "gallery": []
+ },
+ "/": {
+  "hero": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-011.jpg/960px-Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-011.jpg",
+   "author": "Staff Sgt. Bernardo Fuller",
+   "license": "パブリックドメイン",
+   "licenseUrl": "",
+   "alt": "ダビンチのある手術室を見学する医療関係者（米陸軍の病院）"
+  },
+  "sec": [
+   {
+    "head": "ロボット手術のしくみ",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-500.jpg/960px-Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-500.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Col._Lovette_receives_81st_MDG_immersion_tour_170616-F-BD983-500.jpg",
+    "author": "Kemberly Groue",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチ Xi の操作席と患者側のアームがある訓練室（2017年6月）"
+   },
+   {
+    "head": "主な機種",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-010.jpg/960px-Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-010.jpg",
+    "author": "Staff Sgt. Bernardo Fuller",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチのアーム先端の鉗子で細かい作業をする実演（米陸軍の病院）"
+   },
+   {
+    "head": "手術の前に",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-511.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-511.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-511.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "手術の前にロボットのアームを清潔な覆いで包むスタッフ（2016年4月）"
+   },
+   {
+    "head": "これから書くページ",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_01.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_01.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "手術室に置かれたダビンチ Xi の本体と周辺の機器（2023年9月）"
+   },
+   {
+    "head": "このサイトの方針",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_02.jpg/960px-2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-09_-_Robot_chirurgien_Da_Vinci_Xi_-_Centre_hospitalier_de_Vesoul_-_02.jpg",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "病院で公開されたダビンチ Xi（2023年9月、フランス）"
+   }
+  ],
+  "gallery": [],
+  "cards": {
+   "/hoken/jutsushiki/": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-460.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-460.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-460.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ロボットのアームを使って進む手術（2016年5月、米陸軍病院）"
+   },
+   "/hoken/kougaku/": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-469.jpg/960px-WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-469.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-469.jpg",
+    "author": "Marcy Sanchez",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチ Xi の操作席とモニター（2016年5月）"
+   },
+   "/kiso/davinci/": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-009.jpg/960px-Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_Belvoir_Community_Hospital_astounds_with_groundbreaking_technology_and_devotion_to_patient_care_120530-A-AJ780-009.jpg",
+    "author": "Staff Sgt. Bernardo Fuller",
+    "license": "パブリックドメイン",
+    "licenseUrl": "",
+    "alt": "ダビンチの操作席を試す見学者（米陸軍の病院）"
+   },
+   "/kiso/robot/": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cmglee_Cambridge_Science_Festival_2015_da_Vinci_console.jpg/960px-Cmglee_Cambridge_Science_Festival_2015_da_Vinci_console.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cmglee_Cambridge_Science_Festival_2015_da_Vinci_console.jpg",
+    "author": "Cmglee",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "ダビンチの操作席を体験する来場者（2015年、英国の病院）"
+   }
+  }
+ }
+}

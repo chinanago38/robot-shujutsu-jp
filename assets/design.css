@@ -140,3 +140,17 @@ footer.site p a:hover{background:#fff;color:var(--deep)}
   .crumb{border-radius:12px}
 }
 :root{--deep:#0f2c4d;--water:#126fab;--accent:#0f9f92;--green:#5566d8;--sky:#dcedf8}
+.dz-credits{font-size:.74rem;margin:8px 0 18px;color:#4a5a6a}
+.dz-credits summary{cursor:pointer;padding:6px 0}
+.dz-credits ul{margin:4px 0 0;padding-left:1.3em;line-height:1.6}
+.dz-gal .gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+main table th,main table td{overflow-wrap:break-word}
+@media(max-width:600px){main table.dz-cmp th,main table.dz-cmp td{padding:8px 6px;font-size:.8rem}.block table.dz-cmp th:first-child,.block table.dz-cmp td:first-child{min-width:5.3em}}
+.unit-fig{display:grid;grid-template-columns:1fr;gap:8px;margin:14px 0;text-align:center}
+.unit-fig .u{border:2px solid var(--water);border-radius:14px;background:#fff;padding:12px}
+.unit-fig .u b{display:block;color:var(--deep)}
+.unit-fig .u span{display:block;font-size:.84rem;line-height:1.5}
+.unit-fig .main{background:var(--sky)}
+.unit-fig .side{border-style:dashed}
+.unit-fig .arrow{font-size:.82rem;font-weight:700;color:var(--water)}
+.faq details{margin:0 0 10px}

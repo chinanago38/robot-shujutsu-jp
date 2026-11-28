@@ -2,11 +2,13 @@
 """ロボット手術.jp のページを tools/content/*.html から生成する。
 ファイル名 <dir>__<slug>.html → /<dir>/<slug>/、<dir>__index.html → /<dir>/、<name>.html → /<name>/、index.html → /
 1行目 title、2行目 description、3行目以降 本文（h1・p.updated・h2 …・section.sources）。"""
-import glob, html, os, re, datetime
+import sys, glob, html, os, re, datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import design
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--9ckk2d5c5326aby6b.jp"
-CSS_VER = "20261127i"
+CSS_VER = "20261129a"
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("ロボット手術とは", "/kiso/robot/"), ("保険が使える手術", "/hoken/jutsushiki/"), ("費用と高額療養費", "/hoken/kougaku/")]
 SECTION_NAME = {"kiso": ("基礎知識", "/kiso/"), "hoken": ("保険と費用", "/hoken/"), "taiken": ("体験記", "/taiken/")}
@@ -449,6 +451,7 @@ def render(url, title, desc, body):
         j = main.find('<section class="sources block">')
         main = main[:j] + gal + main[j:] if j >= 0 else main + gal
     nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV if os.path.exists(os.path.join(ROOT, u.strip("/"), "index.html")) )
+    main = design.apply(url, main)
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -462,6 +465,7 @@ def render(url, title, desc, body):
 <meta property="og:type" content="{'website' if url == '/' else 'article'}">
 <meta property="og:url" content="{DOMAIN}{url}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
+<link rel="stylesheet" href="/assets/design.css?v={CSS_VER}">
 {AD}
 </head>
 <body>

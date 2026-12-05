@@ -289,7 +289,7 @@ def top_hero(body):
     credit = (f'<p class="credit">写真：{esc(ph[6])} {esc(ph[3])} / <a href="{esc(ph[5])}" rel="noopener license" target="_blank">{esc(ph[4])}</a>'
               f'（<a href="{esc(ph[2])}" rel="noopener" target="_blank">Wikimedia Commons</a>）</p>') if ph else ""
     return (f'<section class="tophero"{bg}><div class="inner"><p class="kicker">ロボット支援手術の基礎知識・保険・費用</p>'
-            f'<h1>ロボット手術を<br>受ける前に知っておきたいこと</h1><p class="lead">どの手術に保険が使えるのか、費用はどのくらいか。厚生労働省などの公的資料をもとに、患者の立場でまとめています。</p>'
+            f'<h1>ロボット手術を<br>受ける前に知っておきたいこと</h1><figure class="cn3d-hero" style="margin:12px 0 16px"><img src="/assets/cn3d-hero-20261205-1280.webp" srcset="/assets/cn3d-hero-20261205-640.webp 640w, /assets/cn3d-hero-20261205-1280.webp 1280w" sizes="(max-width:760px) 100vw, 760px" width="1280" height="720" alt="明るい大きな病院の入口の前の花壇に並ぶ3Dのちんあなご2匹（AIで生成したイメージ）" fetchpriority="high" style="display:block;width:100%;height:auto;border-radius:14px"><figcaption style="font-size:12px;opacity:.75;margin-top:4px">イメージ（AIで生成）</figcaption></figure><p class="lead">どの手術に保険が使えるのか、費用はどのくらいか。厚生労働省などの公的資料をもとに、患者の立場でまとめています。</p>'
             f'<div class="cta"><a class="btn" href="/hoken/jutsushiki/">保険が使える手術</a><a class="btn ghost" href="/kiso/robot/">ロボット手術とは</a></div></div>{credit}</section>\n')
 
 def next_events():

@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-12-22 AdSense 申請前の拡充：公的出典（がん情報サービス・日本内視鏡外科学会）で /kiso/prostate/・rectum/・kidney/・hospital/ の4面を追加（トップの一覧・sitemap に追記。既存の面は build し直さず HEAD のまま＝SA_LD 等の後処理を壊さないため）。次：反映後に live.js で確認し IndexNow。
 - 2026-12-22 パンくずの、面の無い親（一覧）へのリンクを外した（tools/build.py も）。次：なし。
 - 2026-12-14 GA4（G-33E22X6WB3）を全部の面に入れ、プライバシーの文を GA4 を使う形に直して公開した（tools/build.py も直した・IndexNow は送っていない・台帳237）。次：数字が届くかを GA4 で確かめる。
 - 2026-12-14 ファビコンをちんあなご（2匹）に統一（台帳238・favicon.ico と apple-touch-icon.png を追加）。次：Google の読み直し待ち。

@@ -440,7 +440,7 @@ def render(url, title, desc, body):
     crumbs = [("ロボット手術.jp", "/")]
     seg = url.strip("/").split("/")
     if url != "/":
-        if len(seg) == 2 and seg[0] in SECTION_NAME: crumbs.append(SECTION_NAME[seg[0]])
+        if len(seg) == 2 and seg[0] in SECTION_NAME: crumbs.append((SECTION_NAME[seg[0]][0], None))  # 12/22 親の一覧の面は無いのでリンクにしない
         crumbs.append((strip(m.group(1)) if m else title, None))
     crumb = " › ".join(f'<a href="{u}">{esc(t)}</a>' if u else esc(t) for t, u in crumbs)
     if url == "/":

@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-12-23 フッターのちんあなご編集部のマークに、トップ（/）へのリンク（class="mark-top"・読み上げ「トップへ」）を付けた（運営者の OK・作る元と本番の全ページ・大きさと位置は同じ）。次：なし
 - 2026-12-23 全ページに見えるパンくず（帯のすぐ下）と構造化データ（BreadcrumbList・WebPage、トップは WebSite・Organization）を入れた。印は class="pkz"・id="pkz-css"・id="pkz-ld"＝作り直しで消さない（build.js の最後で写す・push-files も写す）。道具と使い方：PC の D:/claudecode-work/pankuzu-1222/progress.md。次：なし。
 - 2026-12-22 AdSense 申請前の点検（手伝い adsense-apply-1222）：点数・加算の条件を厚生労働省の資料で照合（全部一致）。高額療養費の「25%」は確かめられず外し、読めなくなった出典2本を今の資料に替えた。トップの「これから書くページ」を外した。次：AdSense の結果待ち。
 - 2026-12-22 AdSense 申請前の拡充：公的出典（がん情報サービス・日本内視鏡外科学会）で /kiso/prostate/・rectum/・kidney/・hospital/ の4面を追加（トップの一覧・sitemap に追記。既存の面は build し直さず HEAD のまま＝SA_LD 等の後処理を壊さないため）。次：反映後に live.js で確認し IndexNow。
